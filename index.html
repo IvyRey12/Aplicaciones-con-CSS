@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App Moderna con Animaciones</title>
+    
+    <link rel="icon" href="https://unpkg.com/ionicons@7.1.0/dist/ionicons/svg/code-slash-outline.svg" type="image/svg+xml">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+    <div class="container mt-5 flex-grow-1">
+        <div class="row g-4 justify-content-center">
+            
+            <div class="col-md-4">
+                <div class="card minimal-card h-100 p-4">
+                    <div class="icon-box">
+                        <ion-icon name="color-palette-outline"></ion-icon>
+                    </div>
+                    <h4 class="card-title fw-bold">Diseño Limpio</h4>
+                    <p class="card-text text-muted">Interfaz de usuario minimalista y elegante, enfocada en la experiencia del usuario y la simplicidad visual.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card minimal-card h-100 p-4">
+                    <div class="icon-box">
+                        <ion-icon name="flash-outline"></ion-icon>
+                    </div>
+                    <h4 class="card-title fw-bold">Rápido y Fluido</h4>
+                    <p class="card-text text-muted">Animaciones optimizadas con CSS puro que garantizan transiciones suaves y un excelente rendimiento.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card minimal-card h-100 p-4">
+                    <div class="icon-box">
+                        <ion-icon name="phone-portrait-outline"></ion-icon>
+                    </div>
+                    <h4 class="card-title fw-bold">100% Responsivo</h4>
+                    <p class="card-text text-muted">Construido con Bootstrap 5 para adaptarse perfectamente a cualquier pantalla, desde móviles hasta monitores grandes.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <main class="d-flex flex-column justify-content-end align-items-center pb-5">
+        
+        <div class="magic-menu mb-4">
+            <div class="toggle"><ion-icon name="share-social"></ion-icon></div>
+            <li style="--i:0;"><a href="#"><ion-icon name="logo-whatsapp"></ion-icon></a></li>
+            <li style="--i:1;"><a href="#"><ion-icon name="logo-twitter"></ion-icon></a></li>
+            <li style="--i:2;"><a href="#"><ion-icon name="logo-reddit"></ion-icon></a></li>
+            <li style="--i:3;"><a href="#"><ion-icon name="logo-linkedin"></ion-icon></a></li>
+            <li style="--i:4;"><a href="#"><ion-icon name="logo-github"></ion-icon></a></li>
+            <li style="--i:5;"><a href="#"><ion-icon name="logo-instagram"></ion-icon></a></li>
+            <li style="--i:6;"><a href="#"><ion-icon name="logo-facebook"></ion-icon></a></li>
+            <li style="--i:7;"><a href="#"><ion-icon name="logo-youtube"></ion-icon></a></li>
+        </div>
+
+        <div class="nav-container d-flex justify-content-center mb-3">
+            <div class="navigation">
+                <ul>
+                    <li class="list active">
+                        <a href="#">
+                            <span class="icon"><ion-icon name="home-outline"></ion-icon></span>
+                            <span class="text">Inicio</span>
+                        </a>
+                    </li>
+                    <li class="list">
+                        <a href="#">
+                            <span class="icon"><ion-icon name="person-outline"></ion-icon></span>
+                            <span class="text">Perfil</span>
+                        </a>
+                    </li>
+                    <li class="list">
+                        <a href="#">
+                            <span class="icon"><ion-icon name="chatbubble-outline"></ion-icon></span>
+                            <span class="text">Mensajes</span>
+                        </a>
+                    </li>
+                    <li class="list">
+                        <a href="#">
+                            <span class="icon"><ion-icon name="camera-outline"></ion-icon></span>
+                            <span class="text">Fotos</span>
+                        </a>
+                    </li>
+                    <li class="list">
+                        <a href="#">
+                            <span class="icon"><ion-icon name="settings-outline"></ion-icon></span>
+                            <span class="text">Ajustes</span>
+                        </a>
+                    </li>
+                    <div class="indicator"></div>
+                </ul>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="glass-footer text-center py-3 mt-auto">
+        <div class="container">
+            <p class="mb-0">Desarrollado por Iván Reyes</p>
+            <small>Proyecto integrando Bootstrap, HTML, CSS y JS.</small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
